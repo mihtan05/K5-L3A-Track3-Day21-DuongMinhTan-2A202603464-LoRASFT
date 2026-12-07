@@ -4,7 +4,7 @@ Tên nhóm: cá nhân · Lớp: L3A · Repo: K5-L3A-Track3-Day21-DuongMinhTan-2A
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Dương Minh Tân (trưởng nhóm) | 2A202603464 | Làm toàn bộ: mask audit, train, so sánh, export, báo cáo | chưa |
+| 1 | Dương Minh Tân (trưởng nhóm) | 2A202603464 | Làm toàn bộ: mask audit, train, so sánh, export, báo cáo | có |
 
 # Cá nhân
 
